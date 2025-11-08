@@ -1,11 +1,5 @@
-import {
-  PERMISSIONS,
-  RESULTS,
-  requestMultiple,
-  Permission,
-  PermissionStatus,
-  openSettings,
-} from 'react-native-permissions';
+import type { Permission, PermissionStatus } from 'react-native-permissions';
+import { PERMISSIONS, RESULTS, requestMultiple, openSettings } from 'react-native-permissions';
 
 const permissionsMap: Record<string, Permission> = {
   location: PERMISSIONS.ANDROID.ACCESS_COARSE_LOCATION,
@@ -19,7 +13,7 @@ export default class PermissionsService {
   };
 
   static permissionsGranted(permissions: Permission[]) {
-    return permissions.every(permission => {
+    return permissions.every((permission) => {
       const status = this.statuses[permission];
       return status === RESULTS.GRANTED;
     });
@@ -32,7 +26,7 @@ export default class PermissionsService {
     const allGranted = this.permissionsGranted(permissions);
     if (allGranted) {
       const result: Partial<Record<Permission, PermissionStatus>> = {};
-      permissions.forEach(permission => {
+      permissions.forEach((permission) => {
         result[permission] = RESULTS.GRANTED;
       });
       return result;

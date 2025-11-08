@@ -1,5 +1,6 @@
 import React, { useCallback, useEffect } from 'react';
-import { PermissionStatus, RESULTS } from 'react-native-permissions';
+import type { PermissionStatus } from 'react-native-permissions';
+import { RESULTS } from 'react-native-permissions';
 import PermissionsService from '../services/PermissionsService';
 import { Alert } from 'react-native';
 

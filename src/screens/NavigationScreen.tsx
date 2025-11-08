@@ -1,8 +1,8 @@
 import React, { useEffect, useState, useMemo, useCallback } from 'react';
 import { Button, StyleSheet, View } from 'react-native';
 
+import type { NavigationInitErrorCode } from '@googlemaps/react-native-navigation-sdk';
 import {
-  NavigationInitErrorCode,
   NavigationView,
   RouteStatus,
   type ArrivalEvent,
@@ -29,7 +29,7 @@ import OverlayModal from '../components/OverlayModal';
 import useLocationPermissions from '../hooks/useLocationPermissions';
 import RequiredScreen from './RequiredScreen';
 import ThemedScreen from '../components/ThemedScreen';
-import { StackNavigation } from '../navigators/RootStack';
+import type { StackNavigation } from '../navigators/RootStack';
 import { useNavigation as useReactNavigation } from '@react-navigation/native';
 
 enum OverlayType {
@@ -385,15 +385,15 @@ const styles = StyleSheet.create({
   container: {
     flex: 1,
   },
-  map_view: {
-    flex: 1,
-    color: 'transparent',
-  },
   controlButtons: {
     alignSelf: 'stretch',
     flexDirection: 'row',
     flexWrap: 'wrap',
-    margin: 10,
     justifyContent: 'space-evenly',
+    margin: 10,
+  },
+  map_view: {
+    color: 'transparent',
+    flex: 1,
   },
 });

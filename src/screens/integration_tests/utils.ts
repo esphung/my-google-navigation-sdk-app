@@ -1,6 +1,6 @@
 // Delay function execution by given time in ms.
 export const delay = (timeInMs: number): Promise<void> => {
-  return new Promise(resolve => setTimeout(resolve, timeInMs));
+  return new Promise((resolve) => setTimeout(resolve, timeInMs));
 };
 
 // Remove decimals from any floating point number.

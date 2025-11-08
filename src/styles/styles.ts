@@ -17,60 +17,51 @@
 import { StyleSheet } from 'react-native';
 
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-  },
-  map_view: {
-    flex: 1,
-    color: 'transparent',
-  },
   button: {
     backgroundColor: '#2196f3',
   },
-  input: {
-    backgroundColor: '#ffffff',
-    height: 40,
-    margin: 12,
-    borderWidth: 1,
-    padding: 10,
-    flexGrow: 1,
+  container: {
+    flex: 1,
   },
-  rowContainer: {
-    margin: 5,
-    marginLeft: 20,
-    marginRight: 20,
-    flexDirection: 'row',
-    justifyContent: 'space-between',
-    alignItems: 'center',
+  controlButtonGap: {
+    height: 15,
   },
   controlButtons: {
     alignSelf: 'stretch',
     flexDirection: 'row',
     flexWrap: 'wrap',
+    justifyContent: 'space-evenly',
     margin: 10,
-    justifyContent: 'space-evenly',
-  },
-  pagerButtons: {
-    flexDirection: 'row',
-    justifyContent: 'space-evenly',
-    marginHorizontal: 10,
-    marginTop: 10,
-  },
-  controlButtonGap: {
-    height: 15,
   },
   dropdownButtonStyle: {
-    marginLeft: 12,
-    width: '50%',
-    height: 30,
+    alignItems: 'center',
     backgroundColor: '#E9ECEF',
     borderRadius: 12,
     flexDirection: 'row',
+    height: 30,
     justifyContent: 'center',
-    alignItems: 'center',
+    marginLeft: 12,
     paddingHorizontal: 12,
+    width: '50%',
   },
   dropdownButtonTxtStyle: {
+    flex: 1,
+    fontSize: 16,
+    fontWeight: '500',
+    textAlign: 'center',
+  },
+  dropdownItemStyle: {
+    alignItems: 'center',
+    borderBottomColor: '#B1BDC8',
+    borderBottomWidth: 1,
+    flexDirection: 'row',
+    height: 40,
+    justifyContent: 'center',
+    paddingHorizontal: 12,
+    width: '100%',
+  },
+  dropdownItemTxtStyle: {
+    color: '#151E26',
     flex: 1,
     fontSize: 16,
     fontWeight: '500',
@@ -80,22 +71,31 @@ const styles = StyleSheet.create({
     backgroundColor: '#E9ECEF',
     borderRadius: 8,
   },
-  dropdownItemStyle: {
-    width: '100%',
+  input: {
+    backgroundColor: '#ffffff',
+    borderWidth: 1,
+    flexGrow: 1,
     height: 40,
-    flexDirection: 'row',
-    paddingHorizontal: 12,
-    justifyContent: 'center',
-    alignItems: 'center',
-    borderBottomWidth: 1,
-    borderBottomColor: '#B1BDC8',
+    margin: 12,
+    padding: 10,
   },
-  dropdownItemTxtStyle: {
+  map_view: {
+    color: 'transparent',
     flex: 1,
-    fontSize: 16,
-    fontWeight: '500',
-    color: '#151E26',
-    textAlign: 'center',
+  },
+  pagerButtons: {
+    flexDirection: 'row',
+    justifyContent: 'space-evenly',
+    marginHorizontal: 10,
+    marginTop: 10,
+  },
+  rowContainer: {
+    alignItems: 'center',
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    margin: 5,
+    marginLeft: 20,
+    marginRight: 20,
   },
 });
 

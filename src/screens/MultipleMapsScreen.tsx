@@ -2,8 +2,8 @@ import React, { useEffect, useState, useMemo, useCallback, useRef } from 'react'
 import { Button, View } from 'react-native';
 import PagerView, { type PagerViewOnPageSelectedEvent } from 'react-native-pager-view';
 
+import type { NavigationInitErrorCode } from '@googlemaps/react-native-navigation-sdk';
 import {
-  NavigationInitErrorCode,
   NavigationView,
   RouteStatus,
   type ArrivalEvent,
@@ -293,7 +293,7 @@ const MultipleMapsScreen = () => {
     >
       <Button
         title={mapsVisible ? 'Hide maps' : 'Show maps'}
-        onPress={() => setMapsVisible(v => !v)}
+        onPress={() => setMapsVisible((v) => !v)}
       />
 
       {mapsVisible && (

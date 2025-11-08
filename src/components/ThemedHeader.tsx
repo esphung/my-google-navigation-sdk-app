@@ -28,27 +28,27 @@ function ThemedHeader({ title, onPressBack }: { title?: string; onPressBack?: ()
 
 const styles = StyleSheet.create({
   container: {
+    alignItems: 'center',
     flex: 1,
     justifyContent: 'center',
-    alignItems: 'center',
   },
   endPanel: {
+    alignItems: 'center',
     flexBasis: 80,
     height: '100%',
-    width: '100%',
     justifyContent: 'center',
-    alignItems: 'center',
+    width: '100%',
   },
   middlePanel: {
+    alignItems: 'center',
     flex: 1,
     height: '100%',
-    width: '100%',
     justifyContent: 'center',
-    alignItems: 'center',
+    width: '100%',
   },
   row: {
-    flexDirection: 'row',
     alignItems: 'center',
+    flexDirection: 'row',
     flex: 1,
     justifyContent: 'center',
   },
