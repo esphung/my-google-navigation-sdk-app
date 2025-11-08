@@ -1,6 +1,6 @@
 import { useIsFocused, useNavigation } from '@react-navigation/native';
 import { View, Button, StyleSheet } from 'react-native';
-import { StackNavigation } from '../navigators/RootStack';
+import type { StackNavigation } from '../navigators/RootStack';
 import ThemedScreen from '../components/ThemedScreen';
 
 const HomeScreenComponent = () => {
@@ -24,14 +24,14 @@ const HomeScreenComponent = () => {
 };
 
 const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    alignItems: 'center',
-  },
   buttonContainer: {
-    width: '80%',
-    marginVertical: 8,
     gap: 10,
+    marginVertical: 8,
+    width: '80%',
+  },
+  container: {
+    alignItems: 'center',
+    flex: 1,
   },
 });
 

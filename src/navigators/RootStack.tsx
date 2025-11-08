@@ -1,4 +1,4 @@
-import { NavigationProp } from '@react-navigation/native';
+import type { NavigationProp } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import * as React from 'react';
 import HomeScreenComponent from './../screens/HomeScreen';

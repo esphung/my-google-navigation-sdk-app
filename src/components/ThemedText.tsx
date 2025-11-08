@@ -1,4 +1,5 @@
-import { StyleSheet, Text, TextStyle, useColorScheme } from 'react-native';
+import type { TextStyle } from 'react-native';
+import { StyleSheet, Text, useColorScheme } from 'react-native';
 import { colors } from '../styles/colors';
 
 const textColors = {
@@ -26,12 +27,12 @@ const ThemedText = ({
 };
 
 const styles = StyleSheet.create({
-  header: {
-    fontWeight: 'bold',
-    fontSize: 24,
-  },
   body: {
     fontSize: 16,
+  },
+  header: {
+    fontSize: 24,
+    fontWeight: 'bold',
   },
 });
 

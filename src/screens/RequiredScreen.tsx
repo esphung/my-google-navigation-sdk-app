@@ -42,8 +42,8 @@ const RequiredScreen = ({
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    padding: 16,
     gap: 12,
+    padding: 16,
   },
   text: {
     textAlign: 'center',

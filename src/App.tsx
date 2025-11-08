@@ -1,14 +1,11 @@
-import {
-  NavigationProvider,
-  TaskRemovedBehavior,
-  TermsAndConditionsDialogOptions,
-} from '@googlemaps/react-native-navigation-sdk';
+import type { TermsAndConditionsDialogOptions } from '@googlemaps/react-native-navigation-sdk';
+import { NavigationProvider, TaskRemovedBehavior } from '@googlemaps/react-native-navigation-sdk';
 import { NavigationContainer } from '@react-navigation/native';
-import RootStack from './src/navigators/RootStack';
-import ThemedStatusBar from './src/components/ThemedStatusBar';
+import ThemedStatusBar from './components/ThemedStatusBar';
+import RootStack from './navigators/RootStack';
 
 const GoogleNavigationProvider = ({ children }: { children: React.ReactNode }) => {
-  // Initialize Google Navigation SDK here with termsAndConditionsDialogOptions if needed
+  // Initialize Google Navigation SDK here with terms and conditions
   const termsAndConditionsDialogOptions: TermsAndConditionsDialogOptions = {
     title: 'Ny Google Navigation SDK App',
     companyName: 'My Company',
